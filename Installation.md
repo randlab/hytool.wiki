@@ -8,7 +8,8 @@ This directory must be different from your personal directories in which the dat
 
 Then, launch matlab and configure it so that it knows where is the hytool directory. To do that, look for the **Set Path** dialog box, and Add the folder that contains hytool. No need to include the subfolders. Save the paths that you just defined.
 
-To check that the configuration has been made properly, launch the interactive help (click on the ? in the menu), you should see the ****hytool Toolbox appearing in the **Supplemental Software**.  
+To check that the configuration has been made properly, launch the interactive help (click on the ? in the menu), you should see the ****hytool Toolbox appearing in the **Supplemental Software**.  You can then copy and adapt those examples to interpret your own data sets.
+
 
 ### Getting started
 
