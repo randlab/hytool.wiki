@@ -1,10 +1,10 @@
-# Download hytool
+## Download hytool
 
 From github, either download the zipfile, or better if you use git, clone the directory on your machine. Store hytool in a place that will contain only hytool.
 
 This directory must be different from your personal directories in which the data will be stored and where you will interpret them. Normally, one uses one directory per study in which data, and interpretations are stored. It is better to keep those “studies” completely independent from the hytool directory.
 
-# Matlab configuration
+###  Matlab configuration
 
 Then, launch matlab and configure it so that it knows where is the hytool directory. To do that, look for the **Set Path** dialog box, and Add the folder that contains hytool. No need to include the subfolders. Save the paths that you just defined.
 
