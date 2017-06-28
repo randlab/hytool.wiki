@@ -1,4 +1,4 @@
-## Download hytool
+### Download hytool
 
 From github, either download the zipfile, or better if you use git, clone the directory on your machine. Store hytool in a place that will contain only hytool.
 
