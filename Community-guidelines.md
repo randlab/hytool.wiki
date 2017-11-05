@@ -1,5 +1,6 @@
+### Welcome ! 
 
-Welcome ! We appreciate very much your interest in using and or contributing to ``hytool`` and hope that the toolbox will help you interpreting hydrogeological data. 
+We appreciate very much your interest in using and or contributing to ``hytool`` and hope that the toolbox will help you interpreting hydrogeological data. 
 
 ``hytool`` contains a rather large number of analytical solutions for the interpretation of hydraulic tests around wells. But there are still many solutions that are not available because of limited resources and time to code them. Extending the code to other kind of analytical solutions or to include tracer tests will be very much appreciated. Your participation is therefore very welcome.
 
@@ -22,16 +23,15 @@ Then, among the different ideas that could be developped around ``hytool``, one 
 
 Another idea would be to translate the code in python or Julia to allow to use the tools on a completely open environment. Some preliminary attempts have been made in Python and in R ([hytool in R](http://www.hydrogeoexpert.com/tuto-hytool1.php)), but they are still incomplete and some contributions from the community could be very valuable to all.
 
-### Contribute workflow
-
-The preferred workflow for contributing to ``hytool`` is to fork the
+The preferred **workflow** for contributing to ``hytool`` is to fork the
 `hytool repository <https://github.com/UniNE-CHYN/hytool>` on
 GitHub, clone, and develop your modifications on a branch. 
 If you are not familiar with Git, either check the Git documentation <https://git-scm.com/documentation>` online or contact me directly by email.
 
 ### Coding guidelines
 
-To add an analytical solution to ``hytool`` please respect the naming conventions of the already existing analytical solutions. This will help keep ``hytool`` consistent and will facilitate the use of the toolbox. 
+To add an analytical solution to ``hytool`` please respect the _Syntax convention_ of the already existing analytical solutions. These conventions are explained in the documentation of the toolbox available within matlab. Following the syntax convention will help keeping ``hytool`` consistent and will facilitate the use of the toolbox. 
 
-Every new solution should use a three letters code for its name, and a demo file should also be included with a data set allowing to show and check how the solution performs to interepret a data set. All functions must be commented following the usual matlab standards.
+In brief, every new solution should use a three letters code for its name, contain the basic functions allowing to compute the solution in dimensionless form, produce a report, etc. An example (dmo) should also be included with a data set allowing to show and check how the solution performs to interpret a data set. All functions must be commented following the usual matlab standards.
  
+Do not hesitate to contact me if you want more information !
