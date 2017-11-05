@@ -1,10 +1,10 @@
 Using and Contributing to Hytool 
 ===========================
 
-Welcome! We appreciate very much your interest in using contributing to ``hytool``. 
+Welcome! We appreciate very much your interest in using and or contributing to ``hytool``. 
 
 
-How to use
+How to use ``hytool``
 =================
 
 
@@ -14,8 +14,8 @@ How to contribute
 Workflow
 --------
 
-The preferred workflow for contributing to ``array_split`` is to fork the
-`array_split repository <https://github.com/array-split/array_split>`_ on
+The preferred workflow for contributing to ``hytool`` is to fork the
+`hytool repository <https://github.com/UniNE-CHYN/hytool>`_ on
 GitHub, clone, and develop on a branch. Steps:
 
 1. Fork the `array_split repository <https://github.com/array-split/array_split>`_
