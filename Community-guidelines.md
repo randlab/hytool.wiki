@@ -1,11 +1,16 @@
-Using and Contributing to Hytool 
-===========================
 
-Welcome! We appreciate very much your interest in using and or contributing to ``hytool``. 
+Welcome ! We appreciate very much your interest in using and or contributing to ``hytool`` and hope that it will help you interpreting hydrogeological data. 
+
+``hytool`` contains a rather large number of analytical solutions for the interpretation of hydraulic tests around wells. But there are still many solutions that are not available because of limited times to code them. Extending the code to other analytical solutions or to include tracer tests would be very much appreciated.
+
+A translation of the code in python or Julia is also a project that is pending. Some preliminary atempts have been made in Python and in R, but they are still incomplete and some contributions from the community could be very valuable to all.
 
 
 How to use ``hytool``
 =================
+
+The simplest to use ``hytool`` is to follow the installation procedure and to look at the basic example in the matlab documentation.
+
 
 
 How to contribute
