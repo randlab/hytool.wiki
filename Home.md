@@ -1,4 +1,4 @@
-**Hytool ** is an open source, freely available _matlab_ toolbox for the interpretation of hydraulic tests.
+**Hytool** is an open source, freely available _matlab_ toolbox for the interpretation of hydraulic tests.
 
 This github distribution provides the latest release of hytool. The previous distribution on sourceforge is obsolete.
 
