@@ -1,26 +1,22 @@
 
-Welcome ! We appreciate very much your interest in using and or contributing to ``hytool`` and hope that it will help you interpreting hydrogeological data. 
+Welcome ! We appreciate very much your interest in using and or contributing to ``hytool`` and hope that the toolbox will help you interpreting hydrogeological data. 
 
-``hytool`` contains a rather large number of analytical solutions for the interpretation of hydraulic tests around wells. But there are still many solutions that are not available because of limited times to code them. Extending the code to other analytical solutions or to include tracer tests would be very much appreciated.
+``hytool`` contains a rather large number of analytical solutions for the interpretation of hydraulic tests around wells. But there are still many solutions that are not available because of limited times to code them. Extending the code to other analytical solutions or to include tracer tests will be very much appreciated. Your participation is therefore very welcome.
 
-A translation of the code in python or Julia is also a project that is pending. Some preliminary atempts have been made in Python and in R, but they are still incomplete and some contributions from the community could be very valuable to all.
-
-
-How to use ``hytool``
-=================
+# How to use ``hytool``
 
 The simplest to use ``hytool`` is to follow the installation procedure and to look at the basic example in the matlab documentation.
 
+# How to contribute
 
+Among the different ideas that could be developped around ``hytool``, one would be to extend the current toolbox by adding new analytical solutions or new methods for interpretation. For example, the interpretation of pumping test data in unconfined aquifer could be improved by adding the Neuman (1972) solution or the more recent works of Moench and colleagues. Other more recent solutions are also obviously very welcome.
 
-How to contribute
-=================
+Another idea would be to translate the code in python or Julia to allow to use the tools on a completely open environment. Some preliminary attempts have been made in Python and in R ([hytool in R](http://www.hydrogeoexpert.com/tuto-hytool1.php)), but they are still incomplete and some contributions from the community could be very valuable to all.
 
-Workflow
---------
+## Workflow
 
 The preferred workflow for contributing to ``hytool`` is to fork the
-`hytool repository <https://github.com/UniNE-CHYN/hytool>`_ on
+`hytool repository <https://github.com/UniNE-CHYN/hytool>` on
 GitHub, clone, and develop on a branch. Steps:
 
 1. Fork the `array_split repository <https://github.com/array-split/array_split>`_
