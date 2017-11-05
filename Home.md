@@ -4,4 +4,4 @@ This github repository provides the latest release of ``hytool``. The previous d
 
 ![Example of Data interpretation with Hytool](https://github.com/UniNE-CHYN/hytool/blob/master/html/ths_dmo_09.png)
 
-See the following links for instalation and if you want to participate in extending the code .
+See the following links for [installation](https://github.com/UniNE-CHYN/hytool/wiki/Installation) and if you want to [participate](https://github.com/UniNE-CHYN/hytool/wiki/Installation) in this project.
