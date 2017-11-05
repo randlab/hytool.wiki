@@ -1,11 +1,12 @@
 Using and Contributing to Hytool 
 ===========================
 
-.. Start of sphinx doc include.
+Welcome! We appreciate very much your interest in using contributing to ``hytool``. 
 
-Welcome! We appreciate your interest in contributing to ``array_split``. 
-If you haven't done so already, check out the
-`README <https://github.com/array-split/array_split/blob/dev/README.rst>`_
+
+How to use
+=================
+
 
 How to contribute
 =================
