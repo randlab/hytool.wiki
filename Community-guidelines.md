@@ -4,6 +4,8 @@ We appreciate very much your interest in using and or contributing to ``hytool``
 
 ``hytool`` contains a rather large number of analytical solutions for the interpretation of hydraulic tests around wells. But there are still many solutions that are not available because of limited resources and time to code them. Extending the code to other kind of analytical solutions or to include tracer tests will be very much appreciated. Your participation is therefore very welcome.
 
+Do not hesitate to contact me directly if you need more information !
+
 ### How to use hytool
 
 The simplest to use ``hytool`` is to follow the [installation procedure](https://github.com/UniNE-CHYN/hytool/wiki/Installation)   and to look at the basic example in the matlab documentation.
@@ -39,4 +41,3 @@ In brief, every new solution should:
 * include an example (dmo) where the data set is interpreted and allowing to show and check how the solution performs
 * all functions must be documented following the usual matlab standards
  
-Do not hesitate to contact me if you want more information !
